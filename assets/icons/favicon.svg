@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="qt-bg" x1="8%" y1="4%" x2="92%" y2="96%">
+      <stop offset="0%" stop-color="#32E4EA"/>
+      <stop offset="48%" stop-color="#0A8CFF"/>
+      <stop offset="100%" stop-color="#354CE6"/>
+    </linearGradient>
+    <radialGradient id="qt-glow" cx="24%" cy="14%" r="68%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="qt-front" x1="30%" y1="0%" x2="30%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.98"/>
+      <stop offset="100%" stop-color="#E0F6FF" stop-opacity="0.86"/>
+    </linearGradient>
+    <linearGradient id="qt-right" x1="60%" y1="0%" x2="20%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#D4F1FF" stop-opacity="0.82"/>
+    </linearGradient>
+    <linearGradient id="qt-top" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.54"/>
+      <stop offset="100%" stop-color="#BAE6FD" stop-opacity="0.38"/>
+    </linearGradient>
+    <linearGradient id="qt-bot" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E0F4FF" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.46"/>
+    </linearGradient>
+    <clipPath id="qt-clip" clip-rule="evenodd">
+      <path d="M50.00 33.69 Q53.50 27.63 60.50 27.63 L88.50 27.63 Q95.50 27.63 99.00 33.69 L102.50 39.75 Q106.00 45.81 102.50 51.87 L88.50 76.13 Q85.00 82.19 88.50 88.25 L92.00 94.31 Q95.50 100.37 88.50 100.37 L39.50 100.37 Q32.50 100.37 29.00 94.31 L25.50 88.25 Q22.00 82.19 25.50 76.13 Z M68.00 45.81 Q64.00 45.81 62.00 49.27 L45.00 78.73 Q43.00 82.19 47.00 82.19 L60.00 82.19 Q64.00 82.19 66.00 78.73 L83.00 49.27 Q85.00 45.81 81.00 45.81 Z" fill-rule="evenodd"/>
+    </clipPath>
+  </defs>
+  <rect width="128" height="128" rx="30" fill="url(#qt-bg)"/>
+  <rect width="128" height="128" rx="30" fill="url(#qt-glow)"/>
+  <rect x="1.25" y="1.25" width="125.5" height="125.5" rx="28.75" fill="none" stroke="#FFFFFF" stroke-opacity="0.36" stroke-width="1.5"/>
+  <g clip-path="url(#qt-clip)">
+    <path d="M53.5 27.63 L95.5 27.63 L85 45.81 L64 45.81 Z" fill="url(#qt-top)"/>
+    <path d="M22 82.19 L85 82.19 L95.5 100.37 L32.5 100.37 Z" fill="url(#qt-bot)"/>
+    <path d="M53.5 27.63 L64 45.81 L43 82.19 L22 82.19 Z" fill="url(#qt-front)"/>
+    <path d="M95.5 27.63 L106 45.81 L85 82.19 L64 82.19 L85 45.81 Z" fill="url(#qt-right)"/>
+    <line x1="53.5" y1="27.63" x2="64" y2="45.81" stroke="#FFFFFF" stroke-opacity="0.7" stroke-width="1.2"/>
+    <line x1="22" y1="82.19" x2="85" y2="82.19" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="1.2"/>
+  </g>
+  <path d="M50.00 33.69 Q53.50 27.63 60.50 27.63 L88.50 27.63 Q95.50 27.63 99.00 33.69 L102.50 39.75 Q106.00 45.81 102.50 51.87 L88.50 76.13 Q85.00 82.19 88.50 88.25 L92.00 94.31 Q95.50 100.37 88.50 100.37 L39.50 100.37 Q32.50 100.37 29.00 94.31 L25.50 88.25 Q22.00 82.19 25.50 76.13 Z" fill="none" stroke="#FFFFFF" stroke-opacity="0.62" stroke-width="1.3"/>
+</svg>

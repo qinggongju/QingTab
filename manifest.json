@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "QingTab · 轻标签页",
+  "short_name": "轻Tab",
+  "version": "1.1.0",
+  "description": "简洁、通透的液态玻璃浏览器新标签页，支持多引擎搜索联想、全球城市天气、4K动态壁纸本地缓存秒开、拖拽应用坞与可选多端云同步。",
+  "permissions": [
+    "unlimitedStorage"
+  ],
+  "host_permissions": [
+    "https://qingtab.com/*"
+  ],
+  "icons": {
+    "16": "assets/icons/icon-16.png",
+    "32": "assets/icons/icon-32.png",
+    "48": "assets/icons/icon-48.png",
+    "128": "assets/icons/icon-128.png"
+  },
+  "chrome_url_overrides": {
+    "newtab": "index.html"
+  }
+}
