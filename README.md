@@ -4,7 +4,7 @@
 
 # QingTab · 轻标签页
 
-**通透、克制的液态玻璃浏览器新标签页 · Apple TV 级光影动效 · 零依赖原生架构**
+**QingTab-液态玻璃+Apple tv风格的网站标签页，简洁美观，把页面空间还给壁纸～**
 
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](LICENSE)
 [![Manifest V3](https://img.shields.io/badge/Extension-Manifest_V3-34c759.svg)](manifest.json)

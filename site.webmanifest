@@ -1,7 +1,7 @@
 {
   "name": "QingTab · 轻标签页",
   "short_name": "QingTab",
-  "description": "简洁、通透的液态玻璃浏览器新标签页",
+  "description": "QingTab-液态玻璃+Apple tv风格的网站标签页，简洁美观，把页面空间还给壁纸～",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#000000",
