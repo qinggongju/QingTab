@@ -77,8 +77,18 @@
       <p align="center"><b>下层全部应用与 153+ 纯白矢量图标卡片</b></p>
     </td>
     <td width="50%">
+      <img src="docs/screenshots/panel-settings.jpg" alt="5 分栏设置中心与 Mac 1:1 图标风格" />
+      <p align="center"><b>5 分栏液态玻璃设置中心 &amp; Mac 1:1 图标风格</b></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <img src="docs/screenshots/modal-icon-sync.jpg" alt="智能纯白镂空上色与主色调背景联动" />
+      <p align="center"><b>一键获取 &amp; 同步图标颜色（纯白镂空 + 主色调联动）</b></p>
+    </td>
+    <td width="50%">
       <img src="docs/screenshots/panel-wallpaper.jpg" alt="壁纸库与液态玻璃调节" />
-      <p align="center"><b>多源壁纸库 & 4K 动态壁纸离线缓存</b></p>
+      <p align="center"><b>多源壁纸库 &amp; 4K 动态壁纸离线缓存</b></p>
     </td>
   </tr>
   <tr>
